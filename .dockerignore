@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+out/
+
+# OS / IDE
+*.iml
+*.log
+*.swp
+*.DS_Store
+.idea/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
